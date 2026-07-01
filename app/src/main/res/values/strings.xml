@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Daksh</string>
+    <string name="accessibility_service_description">Daksh AI Voice OS Assistant uses this service to read on-screen elements and perform automated clicks/scrolls inside WhatsApp, YouTube, and other apps based on your voice commands. This handles hands-free navigation and media controls.</string>
+</resources>

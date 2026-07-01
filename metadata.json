@@ -1,0 +1,6 @@
+{
+  "name": "Daksh",
+  "description": "An ultra-premium, futuristic AI assistant powered by Gemini, featuring a glassmorphism design, speech integration, local caching, and chat management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
